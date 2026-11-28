@@ -17,11 +17,10 @@ class vector():
         return vector(self.i * x.i, + self.j * x.j, self.k * x.k)
   
 v1=vector(10,6,9)
-v2=vector(2,3,3)
 
 print(f" vector 1: {v1}")
 print(f" vector 2: {v2}")
-
+''
 print(f"Addition : {v1 + v2}")
 print(f"subtraction : {v1 - v2}")
 print(f"Multiplication : {v1 * v2}")
